@@ -11,7 +11,7 @@ the four arrow keys provides access to the other four navigation functions.
 *    Apps+Down     does Page Down 
 
 The Apps key can also be used in combination with some other keys to simply access "special" characters:
-*   Apps+1			  Types ¡ (underside exclamation point)
+*   Apps+1			  Types ¡ (upsidedown exclamation point)
 *   Apps+3			  Types £ (British Pounds Sterling symbol)
 *   Apps+4	      Types € (Euro symbol) or, when shifted, ¢ (cents symbol)
 *   Apps+8			  Types • (bullet) or, when shiftedm ° (degrees)
