@@ -34,6 +34,6 @@ right Alt and the left arrow keys. On that keyboard, using the Fn key with an ar
 "the more exaggerated" version of the arrow key itself. With the Surface Pro 4, Mirosoft moved the Fn 
 key to the left side of the keyboard, removing one-handed access.
 
-Inspiration for the special character typing comes from using the Option key on macOS. (Note: the 
-symbol/key mapping in this script does not match the symbol map on macOS.
+Inspiration for  symbol character typing comes from macOS, where using the Option key provides similar
+access. (Note: the symbol/key mapping in this script does not match the symbol map on macOS.)
 
